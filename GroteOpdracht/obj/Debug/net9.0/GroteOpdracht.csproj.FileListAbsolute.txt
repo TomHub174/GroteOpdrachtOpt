@@ -1,0 +1,14 @@
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.GeneratedMSBuildEditorConfig.editorconfig
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.AssemblyInfoInputs.cache
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.AssemblyInfo.cs
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.csproj.CoreCompileInputs.cache
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\bin\Debug\net9.0\GroteOpdracht.exe
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\bin\Debug\net9.0\GroteOpdracht.deps.json
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\bin\Debug\net9.0\GroteOpdracht.runtimeconfig.json
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\bin\Debug\net9.0\GroteOpdracht.dll
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\bin\Debug\net9.0\GroteOpdracht.pdb
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.dll
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\refint\GroteOpdracht.dll
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.pdb
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\GroteOpdracht.genruntimeconfig.cache
+C:\Asteroids-FP-main (1)\GroteOpdrachtOpt\GroteOpdracht\obj\Debug\net9.0\ref\GroteOpdracht.dll
