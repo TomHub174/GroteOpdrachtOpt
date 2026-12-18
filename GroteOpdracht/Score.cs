@@ -1,8 +1,10 @@
+using GroteOpdracht;
+
 static class Score
 {
     static readonly string[] Dagen = { "ma", "di", "wo", "do", "vr" };
 
-    public static (double score, List<string> fouten) Volledig(Data d, List<List<int>>[,] plan) // fouten voor dubbele orer, route meer dan zoveel liter, dag duurt langer, etc
+    public static (double score, List<string> fouten) Volledig(Data d, List<Route>[,] plan) // fouten voor dubbele orer, route meer dan zoveel liter, dag duurt langer, etc
     {
         double tijd =0, straf = 0;
         var fouten = new List<string>();
